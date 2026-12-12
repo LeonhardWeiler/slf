@@ -23,7 +23,7 @@
               installPhase = "mkdir $out && cp -r node_modules $out";
               dontFixup = true;
               outputHashMode = "recursive";
-              outputHash = "sha256-VQHjna63FBIQ9dg0KUpF8CRG5YDcyD2xBUHvcRq7MAw=";
+              outputHash = "sha256-64B/kU0/PCZv7+lBvwI3EG4wSDsvS5v2rBWfHp/yA1s=";
             };
             frontend = pkgs.stdenvNoCC.mkDerivation {
               name = "slf-frontend";
